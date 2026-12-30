@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.abc.net.au/news",
+  "query": "https://www.abc.net.au/news/world",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/abcnetau/search?${params}`, {
